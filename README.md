@@ -1,12 +1,16 @@
-# Brawlhalla Stats
+# Skald
 
 Your Brawlhalla replays, read on your PC: your stats, your habits, the players you met, and a player that shows the match **without starting the game**.
 
+*First released as "Brawlhalla Stats". The skald was the Viking poet who told the fights after the battle.*
+
 Windows 10 and 11. Free, no account, nothing leaves your computer.
 
-[Download the latest version](https://github.com/ArachnoMLK/Brawlhalla-Stats/releases/latest)
+[Download the latest version](https://github.com/ArachnoMLK/Skald/releases/latest)
 
 > The installer is not signed, so Windows may show a blue window: *More info*, then *Run anyway*.
+
+**The whole story**, from the first idea to today, with our mistakes and our sources: [HISTORY.md](HISTORY.md) ([en français](HISTOIRE.md)).
 
 ## What it does
 
