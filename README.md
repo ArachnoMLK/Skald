@@ -1,0 +1,52 @@
+# Brawlhalla Stats
+
+Your Brawlhalla replays, read on your PC: your stats, your habits, the players you met, and a player that shows the match **without starting the game**.
+
+Windows 10 and 11. Free, no account, nothing leaves your computer.
+
+[Download the latest version](https://github.com/ArachnoMLK/Brawlhalla-Stats/releases/latest)
+
+> The installer is not signed, so Windows may show a blue window: *More info*, then *Run anyway*.
+
+## What it does
+
+- **You**: the legend you play most, win rate, streaks, last session, the legends you beat and the ones that beat you.
+- **Matches**: every replay, with filters by mode, patch, period, result, legend, map and player.
+- **Player**: watch the match with its real maps, skins, effects, sounds and music. Click a KO to jump to it, step frame by frame, change the speed, set effects and music apart.
+- **Views** over the match, as many at once as you like: damage and names of the attacks, hitboxes, hurtboxes and stun, paths, and a radar with only the shapes. Follow a player or move the camera yourself.
+- **Exchanges** beside the match: every attack that hit or missed, combos with their dodge window, team combos, dashes, jumps and dodges. Search in them, click to watch.
+- **Video**: turn a match, or a part of it, into an MP4 with exactly what you chose to show: radar, hitboxes, names of the items, camera, slow motion, sounds and music.
+- **The match in curves**: damage, hits and actions of each player, a lane with every blow and stock, and exact numbers such as accuracy, damage per hit, dash jumps or time in stun.
+- **Legends**: your results with each one, its maps, its opponents.
+- **Players**: everyone you met, with you and against you.
+- **Habits**: where you dodge, in or out (from patch 11.00), which attacks you use, when you play, and a table to cross your data.
+
+The application finds your replays by itself and reads new ones as soon as the game saves them. It speaks English, French, Spanish, Portuguese, German and Italian, and has three themes, each with a day and a night look.
+
+## Which replays can be watched
+
+Stats work for old patches too. The player needs:
+
+- a replay from patch **11.00** or later;
+- the files of the Brawlhalla version that recorded it. Yours is found through Steam. In *Settings*, you can keep a copy of the current version so that today's replays still play after the next patch.
+
+If the player finds KOs that differ from the ones written in the replay, it says so.
+
+## Your files stay yours
+
+The application reads your replays and your own copy of the game on your PC. The game folder is only read, never changed, and no picture, sound or file of Brawlhalla is in the installer. The only thing it fetches from the internet is its own updates, from this page.
+
+This repository holds the installers. The source code is not public.
+
+## Thanks
+
+- [vgmstream](https://github.com/vgmstream/vgmstream) decodes the sounds (ISC licence).
+- [Mediabunny](https://github.com/Vanilagy/mediabunny) writes the videos (MPL 2.0, used unmodified, source at this link).
+- [Tauri](https://tauri.app) and [Preact](https://preactjs.com) (MIT licence).
+- Fonts: Londrina Solid and Schibsted Grotesk (SIL Open Font License).
+
+## Legal
+
+Unofficial project, not affiliated with or endorsed by Blue Mammoth Games or Ubisoft. Brawlhalla and its characters belong to their owners.
+
+See [LICENSE](LICENSE): free to use, not to resell, modify or republish.
