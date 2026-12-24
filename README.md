@@ -26,7 +26,7 @@ Windows 10 and 11. Free, no account, and nothing leaves your computer unless you
 - **Community**: look a player up by name, clan or account number, and see what everybody plays. It holds the matches of the people who chose to share theirs, and is open to them.
 - **Habits**: where you dodge, in or out (from patch 11.00), which attacks you use, when you play, and a table to cross your data.
 
-The application finds your replays by itself and reads new ones as soon as the game saves them. It speaks English, French, Spanish, Portuguese, German and Italian, and has three themes, each with a day and a night look.
+The application finds your replays by itself and reads new ones as soon as the game saves them. It speaks English, French, Spanish, Portuguese, German and Italian, and has eleven themes, one that follows the colours of your legend and one of glass over a map or a picture of yours. The main colour, the corners and the size of the text are yours to choose.
 
 ## Which replays can be watched
 
