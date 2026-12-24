@@ -16,14 +16,14 @@ Windows 10 and 11. Free, no account, and nothing leaves your computer unless you
 
 - **You**: the legend you play most, win rate, streaks, last session, the legends you beat and the ones that beat you.
 - **Matches**: every replay, with filters by mode, patch, period, result, legend, map and player.
-- **Player**: watch the match with its real maps, skins, effects, sounds and music. Click a KO to jump to it, step frame by frame, change the speed, set effects and music apart.
+- **Player**: watch the match with its real maps, skins, effects, sounds and music. Click a KO to jump to it, step frame by frame, change the speed, set effects and music apart. It uses the files of your own game, changed skins included, and has the background options of the game, blur included.
 - **Views** over the match, as many at once as you like: damage and names of the attacks, hitboxes, hurtboxes and stun, paths, and a radar with only the shapes. Follow a player or move the camera yourself.
 - **Exchanges** beside the match: every attack that hit or missed, combos with their dodge window, team combos, dashes, jumps and dodges. Search in them, click to watch.
 - **Video**: turn a match, or a part of it, into an MP4 with exactly what you chose to show: radar, hitboxes, names of the items, camera, slow motion, sounds and music.
 - **The match in curves**: damage, hits and actions of each player, a lane with every blow and stock, and exact numbers such as accuracy, damage per hit, dash jumps or time in stun.
 - **Legends**: your results with each one, its maps, its opponents.
 - **Players**: everyone you met, with you and against you.
-- **Community**: look a player up by name or account number, and see what everybody plays. It holds the matches of the people who chose to share theirs.
+- **Community**: look a player up by name, clan or account number, and see what everybody plays. It holds the matches of the people who chose to share theirs, and is open to them.
 - **Habits**: where you dodge, in or out (from patch 11.00), which attacks you use, when you play, and a table to cross your data.
 
 The application finds your replays by itself and reads new ones as soon as the game saves them. It speaks English, French, Spanish, Portuguese, German and Italian, and has three themes, each with a day and a night look.
@@ -45,9 +45,9 @@ This repository holds the installers. The source code is not public.
 
 ## Sharing, only if you say yes
 
-Nothing is sent until you press *Share my matches* on the Community page. Then, for each online match, the application sends its date, map, mode, length and result, and for every player their name, account number, legend, stocks and what they do with the keys. Anyone with Skald can look these players up.
+The application asks once, at the first start. Nothing is sent before you press *Accept and share*. Then, for each online match, rooms with friends included, it sends its date, map, mode, length and result, and for every player their name, account number, legend, stocks and what they do with the keys. Anyone who shares with Skald can look these players up. In matches older than patch 10.09, which hold no account number, a player is recognised by their name when there is no doubt.
 
-Never sent: your replays, your files, matches in private rooms or offline.
+Never sent: your replays, your files, offline matches. If you agreed before version 1.5.1, rooms and older matches only leave if you accept again.
 
 In *Settings* you can stop, or delete what you sent; a match that somebody else shared too stays. If you do not want to appear at all, [open an issue](https://github.com/ArachnoMLK/Skald/issues) with your account number and you will be removed.
 
