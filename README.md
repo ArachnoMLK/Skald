@@ -4,7 +4,7 @@ Your Brawlhalla replays, read on your PC: your stats, your habits, the players y
 
 *First released as "Brawlhalla Stats". The skald was the Viking poet who told the fights after the battle.*
 
-Windows 10 and 11. Free, no account, and nothing leaves your computer unless you choose to share your matches.
+Windows 10 and 11. Free, no account, and nothing leaves your computer unless you choose to share your matches or to show ratings.
 
 [Download the latest version](https://github.com/ArachnoMLK/Skald/releases/latest)
 
@@ -14,7 +14,7 @@ Windows 10 and 11. Free, no account, and nothing leaves your computer unless you
 
 ## What it does
 
-- **You**: the legend you play most, win rate, streaks, last session, the legends you beat and the ones that beat you.
+- **You**: the legend you play most, win rate, streaks, last session, the legends you beat and the ones that beat you. Your progress week after week, and your rating and rank if you want them.
 - **Matches**: every replay, with filters by mode, patch, period, result, legend, map and player.
 - **Player**: watch the match with its real maps, skins, effects, sounds and music. Click a KO to jump to it, step frame by frame, change the speed, set effects and music apart. It uses the files of your own game, changed skins included, and has the background options of the game, blur included.
 - **Views** over the match, as many at once as you like: damage and names of the attacks, hitboxes, hurtboxes and stun, paths, and a radar with only the shapes. Follow a player or move the camera yourself.
@@ -46,6 +46,10 @@ This repository holds the installers. The source code is not public.
 ## Sharing, only if you say yes
 
 The application asks once, at the first start. Nothing is sent before you press *Accept and share*. Then, for each online match, rooms with friends included, it sends its date, map, mode, length and result, and for every player their name, account number, legend, stocks and what they do with the keys. Anyone who shares with Skald can look these players up. In matches older than patch 10.09, which hold no account number, a player is recognised by their name when there is no doubt.
+
+The server also asks the official API of Brawlhalla for the rating of the players of the Community, and keeps it day after day.
+
+**Ratings** are a separate choice, off at first. When you press *Show ratings*, Skald asks the official API of Brawlhalla about the players shown, by their account number. If you also share your matches, the history of a rating comes from the server of Skald.
 
 Never sent: your replays, your files, offline matches. To watch over its limits, the server also keeps for 90 days how many matches each copy of Skald sent, hour by hour. If you agreed before version 1.5.1, rooms and older matches only leave if you accept again.
 
