@@ -4,7 +4,7 @@ Your Brawlhalla replays, read on your PC: your stats, your habits, the players y
 
 *First released as "Brawlhalla Stats". The skald was the Viking poet who told the fights after the battle.*
 
-Windows 10 and 11. Free, no account, nothing leaves your computer.
+Windows 10 and 11. Free, no account, and nothing leaves your computer unless you choose to share your matches.
 
 [Download the latest version](https://github.com/ArachnoMLK/Skald/releases/latest)
 
@@ -23,6 +23,7 @@ Windows 10 and 11. Free, no account, nothing leaves your computer.
 - **The match in curves**: damage, hits and actions of each player, a lane with every blow and stock, and exact numbers such as accuracy, damage per hit, dash jumps or time in stun.
 - **Legends**: your results with each one, its maps, its opponents.
 - **Players**: everyone you met, with you and against you.
+- **Community**: look a player up by name or account number, and see what everybody plays. It holds the matches of the people who chose to share theirs.
 - **Habits**: where you dodge, in or out (from patch 11.00), which attacks you use, when you play, and a table to cross your data.
 
 The application finds your replays by itself and reads new ones as soon as the game saves them. It speaks English, French, Spanish, Portuguese, German and Italian, and has three themes, each with a day and a night look.
@@ -38,9 +39,17 @@ If the player finds KOs that differ from the ones written in the replay, it says
 
 ## Your files stay yours
 
-The application reads your replays and your own copy of the game on your PC. The game folder is only read, never changed, and no picture, sound or file of Brawlhalla is in the installer. The only thing it fetches from the internet is its own updates, from this page.
+The application reads your replays and your own copy of the game on your PC. The game folder is only read, never changed, and no picture, sound or file of Brawlhalla is in the installer. On the internet, it only reads its updates from this page and the Community page.
 
 This repository holds the installers. The source code is not public.
+
+## Sharing, only if you say yes
+
+Nothing is sent until you press *Share my matches* on the Community page. Then, for each online match, the application sends its date, map, mode, length and result, and for every player their name, account number, legend, stocks and what they do with the keys. Anyone with Skald can look these players up.
+
+Never sent: your replays, your files, matches in private rooms or offline.
+
+In *Settings* you can stop, or delete what you sent; a match that somebody else shared too stays. If you do not want to appear at all, [open an issue](https://github.com/ArachnoMLK/Skald/issues) with your account number and you will be removed.
 
 ## Thanks
 

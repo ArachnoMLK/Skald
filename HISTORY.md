@@ -95,6 +95,6 @@ When the result of a match differs from the one written in the replay, the appli
 
 - No picture, sound or file of Brawlhalla in the application: it reads the ones on your PC and never changes the game.
 - Nothing touches the running game, online play or the anti-cheat.
-- Your replays and statistics stay with you.
+- Your replays stay with you. Since 1.5.0 you can choose to share a summary of your online matches; nothing leaves without your yes.
 
 Unofficial project, not affiliated with Blue Mammoth Games or Ubisoft. Brawlhalla and its characters belong to their owners.
