@@ -18,7 +18,7 @@ Windows 10 and 11. Free, no account, and nothing leaves your computer unless you
 - **Matches**: every replay, with filters by mode, patch, period, result, legend, map and player.
 - **Player**: watch the match with its real maps, skins, effects, sounds and music. Click a KO to jump to it, step frame by frame, change the speed, set effects and music apart. It uses the files of your own game, changed skins included, and has the background options of the game, blur included.
 - **Views** over the match, as many at once as you like: damage and names of the attacks, hitboxes, hurtboxes and stun, paths, and a radar with only the shapes. Follow a player or move the camera yourself.
-- **Exchanges** beside the match: every attack that hit or missed, combos with their dodge window, team combos, dashes, jumps and dodges. Search in them, click to watch.
+- **Exchanges** beside the match: every attack that hit or missed, combos with their dodge window, team combos, dashes, jumps and dodges. Search in them, click to watch. A team combo has a link to [Combo Codex](https://combocodex.com/), the community site, with its legends and weapons.
 - **Video**: turn a match, or a part of it, into an MP4 with exactly what you chose to show: radar, hitboxes, names of the items, camera, slow motion, sounds and music.
 - **The match in curves**: damage, hits and actions of each player, a lane with every blow and stock, and exact numbers such as accuracy, damage per hit, dash jumps or time in stun.
 - **Legends**: your results with each one, its maps, its opponents.
