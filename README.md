@@ -33,7 +33,7 @@ The application finds your replays by itself and reads new ones as soon as the g
 Stats work for old patches too. The player needs:
 
 - a replay from patch **11.00** or later;
-- the files of the Brawlhalla version that recorded it. Yours is found through Steam. In *Settings*, you can keep a copy of the current version so that today's replays still play after the next patch.
+- the files of the Brawlhalla version that recorded it. Yours is found through Steam. Skald keeps what it needs of each version by itself, so that today's replays still play after the next patch: about 340 MB for the first version, much less for the next ones. You can turn this off in *Settings*.
 
 If the player finds KOs that differ from the ones written in the replay, it says so.
 
@@ -47,7 +47,7 @@ This repository holds the installers. The source code is not public.
 
 The application asks once, at the first start. Nothing is sent before you press *Accept and share*. Then, for each online match, rooms with friends included, it sends its date, map, mode, length and result, and for every player their name, account number, legend, stocks and what they do with the keys. Anyone who shares with Skald can look these players up. In matches older than patch 10.09, which hold no account number, a player is recognised by their name when there is no doubt.
 
-Never sent: your replays, your files, offline matches. If you agreed before version 1.5.1, rooms and older matches only leave if you accept again.
+Never sent: your replays, your files, offline matches. To watch over its limits, the server also keeps for 90 days how many matches each copy of Skald sent, hour by hour. If you agreed before version 1.5.1, rooms and older matches only leave if you accept again.
 
 In *Settings* you can stop, or delete what you sent; a match that somebody else shared too stays. If you do not want to appear at all, [open an issue](https://github.com/ArachnoMLK/Skald/issues) with your account number and you will be removed.
 
