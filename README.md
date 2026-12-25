@@ -14,7 +14,8 @@ Windows 10 and 11. Free, no account, and nothing leaves your computer unless you
 
 ## What it does
 
-- **You**: the legend you play most, win rate, streaks, last session, the legends you beat and the ones that beat you. Your progress week after week, and your rating and rank if you want them.
+- **You**: the legend you play most, win rate, streaks, last session, the legends you beat and the ones that beat you. Your progress week after week.
+- **Brawlhalla**: a tab on every profile with what the official API knows: rating and rank with their curve, weapons, legends, damage, KOs, level and guild. Two players can be compared with it.
 - **Matches**: every replay, with filters by mode, patch, period, result, legend, map and player.
 - **Player**: watch the match with its real maps, skins, effects, sounds and music. Click a KO to jump to it, step frame by frame, change the speed, set effects and music apart. It uses the files of your own game, changed skins included, and has the background options of the game, blur included.
 - **Views** over the match, as many at once as you like: damage and names of the attacks, hitboxes, hurtboxes and stun, paths, and a radar with only the shapes. Follow a player or move the camera yourself.
