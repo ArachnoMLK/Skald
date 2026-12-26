@@ -59,6 +59,10 @@ Never sent: your replays, your files, offline matches. To watch over its limits,
 
 In *Settings* you can stop whenever you want: what was already sent stays. Under *My data* you can ask for your identity to be erased: your name and account number leave the servers for good, and the matches stay with a "Hidden player" in your place. If you do not want to appear at all, [open an issue](https://github.com/ArachnoMLK/Skald/issues) with your account number and you will be removed.
 
+## Talk about it
+
+The guild VALHOST has a channel for Skald and a forum for your suggestions on its Discord: [discord.gg/DTDHGbA9he](https://discord.gg/DTDHGbA9he).
+
 ## Thanks
 
 - [vgmstream](https://github.com/vgmstream/vgmstream) decodes the sounds (ISC licence).
