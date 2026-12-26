@@ -27,7 +27,7 @@ Windows 10 and 11. Free, no account, and nothing leaves your computer unless you
 - **Community**: look a player up by name, old name, clan or account number, and search inside their matches by player, clan, legend or map: legends, maps, modes, teammates, opponents, hours, attacks and dodges, and how the two of you did together and against each other. See what everybody plays. Under each match, a summary tells how the stocks went and what spoke for each side. Any player also has a card: one picture with their legend and their figures, to paste in a conversation. Two players can be put face to face, with a card of their duel. It holds the matches of the people who chose to share theirs, and is open to them.
 - **Training**, inside your matches: each match lists its mistakes, the hits you took. Click one and it plays beside the same moment with another action, then go on to the next. Every other action is tried with the rules of the game. A profile tells your strengths and weaknesses against the opponents of the same matches, and what changes when you lose. From patch 11.00 on.
 - **Combos**: what really follows each attack, for every legend and weapon, at every damage. Skald tries every follow-up with the rules of your own game against an opponent who keeps dodging, plays each combo on screen with what to press and when, and counts those you do in your matches.
-- **Your profile**, for who shares: a title and a background to earn, animated for the most faithful, and the legend that stands on it. The first 20 to share stay *Founders*.
+- **Your profile**, for who shares: on a page of its own: any legend, skin, colours, weapon in hand, pose or emote of the game, moving or stopped at the picture you choose; a title to earn, and a background, some of which follow your guild, your rank or your legend. The first 20 to share stay *Founders*.
 - **Habits**: where you dodge, in or out (from patch 11.00), which attacks you use, when you play, and a table to cross your data.
 
 The application finds your replays by itself and reads new ones as soon as the game saves them. It speaks English, French, Spanish, Portuguese, German, Italian, Polish, Turkish, Russian, Japanese, Chinese and Arabic, and has eleven themes, one that follows the colours of your legend and one of glass over a map or a picture of yours. The main colour, the corners and the size of the text are yours to choose.
@@ -51,7 +51,7 @@ This repository holds the installers. The source code is not public.
 
 The application asks once, at the first start. Nothing is sent before you press *Accept and share*. Then, for each online match, rooms with friends included, it sends its date, map, mode, length and result, and for every player their name, account number, legend, stocks and what they do with the keys. Anyone who shares with Skald can look these players up. In matches older than patch 10.09, which hold no account number, a player is recognised by their name when there is no doubt.
 
-The server also asks the official API of Brawlhalla for the rating of the players of the Community, and keeps it day after day.
+The server also asks the official API of Brawlhalla for the rating of the players of the Community, and keeps it day after day, and for the name of the guild of those who have a profile.
 
 **Ratings** are a separate choice, off at first. When you press *Show ratings*, Skald asks the official API of Brawlhalla about the players shown, by their account number. If you also share your matches, the history of a rating comes from the server of Skald.
 
