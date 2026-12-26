@@ -57,7 +57,7 @@ The server also asks the official API of Brawlhalla for the rating of the player
 
 Never sent: your replays, your files, offline matches. To watch over its limits, the server also keeps for 90 days how many matches each copy of Skald sent, hour by hour. If you agreed before version 1.5.1, rooms and older matches only leave if you accept again.
 
-In *Settings* you can stop, or delete what you sent; a match that somebody else shared too stays. If you do not want to appear at all, [open an issue](https://github.com/ArachnoMLK/Skald/issues) with your account number and you will be removed.
+In *Settings* you can stop whenever you want: what was already sent stays. Under *My data* you can ask for your identity to be erased: your name and account number leave the servers for good, and the matches stay with a "Hidden player" in your place. If you do not want to appear at all, [open an issue](https://github.com/ArachnoMLK/Skald/issues) with your account number and you will be removed.
 
 ## Thanks
 
