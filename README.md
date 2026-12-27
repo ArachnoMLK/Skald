@@ -55,7 +55,7 @@ The server also asks the official API of Brawlhalla for the rating of the player
 
 **Ratings** are a separate choice, off at first. When you press *Show ratings*, Skald asks the official API of Brawlhalla about the players shown, by their account number. If you also share your matches, the history of a rating comes from the server of Skald.
 
-**Your phone** is a separate choice too. When you link one, this PC sends a summary of your training: the causes of the hits you took, your goals, and your 15 dearest mistakes with their opponent. The server keeps it encrypted, without the key, which only your PC and your phones hold. *Unlink* deletes it, and it is forgotten after 90 days without news.
+**Your phone** is a separate choice too. When you link one, this PC sends a summary of your training: the causes of the hits you took, your goals, and your 15 dearest mistakes with their opponent, each with a film of five seconds. The films are encrypted on this PC, so even the server cannot watch them, and they are only made while no game is running. The server keeps it encrypted, without the key, which only your PC and your phones hold. *Unlink* deletes it, and it is forgotten after 90 days without news.
 
 Never sent: your replays, your files, offline matches. To watch over its limits, the server also keeps for 90 days how many matches each copy of Skald sent, hour by hour. If you agreed before version 1.5.1, rooms and older matches only leave if you accept again.
 
