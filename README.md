@@ -4,7 +4,7 @@ Your Brawlhalla replays, read on your PC: your stats, your habits, the players y
 
 *First released as "Brawlhalla Stats". The skald was the Viking poet who told the fights after the battle.*
 
-Windows 10 and 11. Free, no account, and nothing leaves your computer unless you choose to share your matches or to show ratings.
+Windows 10 and 11. Free and no account. Your replays never leave your computer. Skald asks the official API of Brawlhalla for the public ratings of the players shown, by their account number; nothing else is sent unless you choose to share your matches.
 
 [Download the latest version](https://github.com/ArachnoMLK/Skald/releases/latest)
 
@@ -61,7 +61,7 @@ The application asks once, at the first start. Nothing is sent before you press 
 
 The server also asks the official API of Brawlhalla for the rating of the players of the Community, and keeps it day after day, and for the name of the guild of those who have a profile.
 
-**Ratings** are a separate choice, off at first. When you press *Show ratings*, Skald asks the official API of Brawlhalla about the players shown, by their account number. If you also share your matches, the history of a rating comes from the server of Skald.
+**Ratings** are public data of Brawlhalla, always shown since version 3.14.2: Skald asks the official API of Brawlhalla about the players shown, by their account number. If you also share your matches, the history of a rating comes from the server of Skald.
 
 **Your phone** is a separate choice too. When you link one, this PC sends a summary of your training: the causes of the hits you took, your goals, and, for the last 72 hours, your last 30 mistakes and the 15 dearest with their opponent, each with a film of five seconds. The films are encrypted on this PC, so even the server cannot watch them. They are made after your matches, or while you play if you choose so. The server keeps it encrypted, without the key, which only your PC and your phones hold. *Unlink* deletes it, and it is forgotten after 90 days without news.
 
