@@ -30,7 +30,7 @@ Windows 10 and 11. Free, no account, and nothing leaves your computer unless you
 - **Openings**: every time an opponent missed near you while one of your attacks would have touched before they could move. Skald proves it by playing the scene with that attack, and lets you play it yourself.
 - **Reads and reactions**: an opponent in front of you dodges, jumps, waits or attacks on wake-up. Catch them after you saw it, or find their habit and go before they do. They can also answer like someone you met. Skald lists what catches every dodge, for each legend and weapon.
 - **The sheet of an opponent**: how to beat them. Their habits that clearly stand out from most players, what they hit you with, what works on them, and the legend that works best for you. Yours too, as an opponent would read it.
-- **Your place among the players**: who touches first, attacks that touch nobody, openings punished and more, each compared with 1,021 players.
+- **Your place among the players**: who touches first, attacks that touch nobody, openings punished and more, each compared with 1,021 players met in the matches of one person: mostly one level, not all of Brawlhalla.
 - **A session at a time**: your wins beside what was to be expected against these opponents, and a word after four losses in a row when they usually cost you more.
 - **Your saga of the year**, in December and January: the year told page after page, with cards to turn over and a picture to share.
 - **The next rank**, for who shows ratings: points left, matches it takes at your pace, and your place among the ranked players.
